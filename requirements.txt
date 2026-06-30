@@ -3,4 +3,6 @@ opencv-python
 numpy
 requests
 python-dotenv
+pydantic
+openai
 # -e .
